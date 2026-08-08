@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(144, 9, 90);
+        }
+        div{
+            margin: 10%;
+        }
+        label{
+            color: rgb(97, 241, 241);
+            font-size: 20px;
+            font-weight: 700;
+            margin: 10px;
+            padding: 10px;
+        }
+        input{
+            background-color: rgb(174, 233, 199);
+            font-size: 18px;
+            font-weight: 500;
+            margin: 20px;
+        }
+       select{
+           background-color: aquamarine;
+           font-size: 16px;
+            font-weight: 600;
+            width: 200px;
+            height: 30px;
+            margin: 15px;
+            color: blue;
+        }
+        #result{
+            font-size: 20px;
+            font-weight: 600;
+            color: lightgreen;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main-div">
+        <div>
+            <label for="" id="changeName">Your Name =>  </label>
+            <input type="text" name="" id="ice">
+            <br>
+            <label >Choose an ice creame Flavour :-
+                <select name="iceCreams" id="iceCreams" onchange="selectElement()">
+                    <option value="">Select One_</option>
+                    <option value="chocolate">chocolate</option>
+                    <option value="sardine">sardine</option>
+                    <option value="vanilla">vanilla</option>
+                </select>    
+            </label>
+           <br>
+           <div id="result"></div>
+        </div>
+    </div>
+    <script>
+        var fr = document.getElementById("changeName");
+        const selectElement = () => {
+            const inputChange = document.getElementById('ice').value;
+            const iceCreams = document.getElementById('iceCreams').value;
+            const result = document.getElementById('result');
+            result.innerHTML = `Mr ${inputChange} select ${iceCreams} ice-cream flavour.`
+            
+        }
+        fr.innerHTML = "My Friends Name :-";
+        
+    </script>
+</body>
+</html>

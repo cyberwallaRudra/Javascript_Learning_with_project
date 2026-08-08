@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(40, 2, 40);
+        }
+        p{
+            color: rgb(167, 252, 208);
+            font-weight: 600;
+            font-size: 22px;
+        }
+        .effect1{
+            height: 50px;width: 50%;border: 3px solid green;
+            background-color: rgb(161, 215, 240);
+            margin-left: 25%;
+            font-weight: 600;
+            font-size: 25px;
+            color: rgb(244, 113, 48);
+        }
+    </style>
+</head>
+<body>
+    <div class="main_div">
+     <div>
+        <p>A function is triggered when the user is pressing a key in the input field.</p>
+        <br>
+        <input type="text" class="effect1" onkeypress="kp()" onkeydown="kd()" onkeyup="ku()">
+        <br>
+        <p id="keys"></p>
+     </div>
+    </div>
+
+    
+    <script>
+        const kp = () => {
+         document.getElementById("keys").innerHTML = `you press ${event.key} and it's code is ${event.code}`;
+        }
+
+        const kd = () => {
+            document.getElementById("keys").innerHTML = `key is Down.`
+        }
+
+        const ku = () => {
+            document.getElementById("keys").innerHTML = `key is Up.`
+        }
+    </script>
+</body>
+</html>

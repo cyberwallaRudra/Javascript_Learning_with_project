@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Zone </title>
+</head>
+<body>
+    <p>Click Below Button to show my Birthday date :- </p>
+    <button onclick="showDate()"> Try it </button>
+    <p id="demo"></p>
+    <p id="gift"></p>
+    <script>
+        function showDate() {
+            var da = new Date(2023,7,15);
+            da.setHours(0);   // month index 0-11 then it has to show august but show june.
+            // da.setHours(5);
+            document.getElementById("demo").innerHTML = da;
+            document.getElementById("gift").innerText = "Please buy a Gift for me."; 
+        }
+    </script>
+</body>
+</html>

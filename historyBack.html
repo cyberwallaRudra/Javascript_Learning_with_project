@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(3, 3, 68);
+            display: flex;
+            flex-wrap: wrap;
+            
+        }
+        .button_su{
+            background-color: rgb(240, 165, 33);
+            color: white;
+            margin: 5% 40% 2% 40% ;
+            font-weight: normal;
+            font-size: 18px;
+            width: 132px;
+            text-align: center;
+            border-radius: 3px;
+            transition: 400ms;
+            text-decoration: none;
+            padding: 10px 22px;
+            z-index: 100000;
+            outline: none;
+            border: none;
+            box-shadow: 0px 10px 8px -8px rgba(0, 0, 0, 0.6);
+        }
+
+        p{
+            text-align: center;
+            color: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+<body>
+   <button class="button_su" onclick=" goback()">Go Back</button>
+   <p>Notice :-  Clicking on the Back button here will redirect you to the previous url in the history List.</p>
+   <script>
+    function goback() {
+        window.history.back();
+    }
+   </script>
+</body>
+</html>

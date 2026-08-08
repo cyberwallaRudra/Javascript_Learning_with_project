@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>Document</title>
+    <style>
+        body{
+            height: 100vh;
+            width: 100vw;
+            font-family: 'inconsolata' , sans-serif;
+            background: #2a364f;
+            display: grid;
+           
+            /* place-items: center; */
+        }
+
+        .c{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        button{
+            display: inline-block;
+            background: #f8b627;
+            color: #f4f4f4;
+            font-size: 16px;
+            font-weight: normal;
+            width: 132px;
+            text-align: center;
+            border-radius: 3px;
+            transition: 400ms;
+            text-decoration: none;
+            padding: 10px 22px;
+            z-index: 100000;
+            outline: none;
+            border: none;
+        }
+        button{
+            cursor: pointer;
+        }
+        p{
+            text-align: center;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        h1{
+            color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+ 
+    <div class="c">
+        
+   <p class="para">Plz Like our Work.. </p>
+   <p class="para">Plz buy a gift for me.</p>
+   <p>Don't Forget My Birthday.</p>
+   <h1 id="heading">Changed the content...</h1>
+
+   <button onclick="changeContent()">click Me</button>
+    </div>
+
+   <script>
+    const changeContent = () => {
+        document.getElementById('heading').innerHTML = "Zeeshan Ahmad"
+        console.log(document.getElementsByClassName9('para'));
+        
+    }
+   </script>
+</body>
+</html>

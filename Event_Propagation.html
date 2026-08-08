@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parentDiv {
+            border: 1px solid rgb(19, 22, 12);
+            height: 150px;
+            width: 200px;
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: olivedrab;
+            cursor: pointer;
+           
+        }
+        .childDiv {
+            border: 1px solid rgb(19, 22, 12);       
+            height: 100px;
+            width: 150px;
+            background-color: rgb(35, 124, 142);
+            cursor: help;
+        }
+    </style>
+</head>
+<body>
+    <div class="parentDiv" id="parentID">
+        <div class="childDiv" id="childID">
+        </div>
+    </div>
+    <script>
+        const parentId = document.getElementById("parentID");
+        const childID  = document.getElementById("childID");
+
+        const parentCall = () => {
+            alert('parent div Call');
+        }
+
+        const childCall = () => {
+            alert('Child DIV Call');
+            event.stopPropagation();        // used to stop parent div call..
+        }
+
+// note By default event bubbling is happens. meanst 1st child then parent.
+
+        parentId.addEventListener('click',parentCall);
+        childID.addEventListener('click',childCall);
+
+  //      parentId.addEventListener('click',parentCall, true);         this is used for event Capturing. here true value is for our event capturing.
+ //       childID.addEventListener('click',childCall,  true);         by default 3rd argument is False but we can set it true 
+    </script>
+</body>
+</html>

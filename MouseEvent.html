@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #con{height: 150px;width: 50%;border: 3px solid green;
+            background-color: blanchedalmond;
+            margin-left: 25%;}
+        #para1{
+            font-weight: 600;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body style="background-color: rgb(168, 232, 232);">
+    <div id="para" onmousedown="md()" onmouseup="mu()">
+        <p id="para1">class’s interface can be full abstracted from its implementation using the “interface” keyword.
+            They are similar to class except that they lack instance variables and their methods are
+            declared without any body.
+            ●
+            Several classes can implement an interface.
+            ●
+            Interfaces are used to implement multiple inheritances.
+            ●
+            Variables are public, final and static.
+            ●
+            To implement an interface, a class must create a complete set of methods as defined by
+            an interface.</p>
+    </div>
+    <div id="cont">
+        <div id="con" ></div>
+    </div>
+    <script>
+        function md(){
+            document.getElementById("para1").style.color = "skyblue";
+        }
+        function mu(){
+            document.getElementById("para1").style.color = "green";
+        }
+
+        const mEnter = document.getElementById("con");
+        mEnter.addEventListener('mouseenter',( )=> {
+            mEnter.style.backgroundColor = "red";
+            console.log("Mouse Enter Bro");
+        });
+        mEnter.addEventListener('mouseleave',( )=> {
+            mEnter.style.backgroundColor = "blue";
+            console.log("Mouse leave Bro");
+        });
+    </script>
+</body>
+</html>
